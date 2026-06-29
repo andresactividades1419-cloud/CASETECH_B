@@ -1,4 +1,4 @@
-# Casetech Backend 🚀
+# Casetech Backend
 
 Este es el backend del proyecto **Casetech**, un sistema de gestión para una fábrica de casetones diseñado como un monolito en tres capas (Routes -> Controllers -> Models/DB). El backend está construido en **Python** utilizando **FastAPI** y **SQLAlchemy** (ORM) con una base de datos relacional **PostgreSQL**.
 
