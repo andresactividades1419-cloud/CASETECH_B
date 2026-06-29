@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+bin/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Entornos y Variables de Configuración Local ---
+.env
+.env.local
+.env.*.local
+*.private
+
+# --- Logs y Bases de datos temporales ---
+*.log
+*.sqlite3
+*.db
+
+# --- Editores y Entornos de Desarrollo ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+Desktop.ini
